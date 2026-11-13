@@ -2,7 +2,7 @@
 
 # 🎃 万圣节游戏合集 — 12 款免费浏览器小游戏
 
-**[🎃 在线游玩全部 12 款万圣节游戏 →](https://ashintop.github.io/halloween-games/)**
+**[🎃 在线游玩全部 12 款万圣节游戏 →](https://crazy3d.org/tag/halloween-games)**
 
 **Midnight Candy Club · 午夜糖果俱乐部**收录十二款温暖又有一点神秘的万圣节小游戏：南瓜数字谜题、鬼屋牌局、糖果方块、镜像幽灵、怪物音乐、节奏演奏与小小的 3D 冒险。点击合集中的卡片进入播放器，也可以直接使用下面每款游戏的在线链接。👻
 
@@ -17,99 +17,99 @@
 
 ### 01 · 🎃 南瓜灯觉醒 · Pumpkin 2048
 
-**[立即游玩](https://halloween-2048.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-2048) · [视频介绍](https://halloween-2048.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/midnight-pumpkin-2048)** · [源码](https://github.com/AshinTop/halloween-2048) · [视频介绍](https://halloween-2048.crazy3d.org/intro.html)
 
 滑动相同的南瓜数字牌，合并并向 2048 前进，再挑战三道限制步数的固定灯笼试炼。月光交换为熟悉的合并规则加入位置规划；方向键和屏幕方向按钮都能操作。
 
-[![实际游戏界面截图 — Pumpkin 2048](https://halloween-2048.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-2048.crazy3d.org/)
+[![实际游戏界面截图 — Pumpkin 2048](https://halloween-2048.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/midnight-pumpkin-2048)
 
 ### 02 · 🃏 鬼屋纸牌 · Haunted FreeCell
 
-**[立即游玩](https://halloween-freecell.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-freecell) · [视频介绍](https://halloween-freecell.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-freecell)** · [源码](https://github.com/AshinTop/halloween-freecell) · [视频介绍](https://halloween-freecell.crazy3d.org/intro.html)
 
 游玩完整的 52 张 FreeCell 牌局，或挑战三道灯笼救援残局。可拖动单牌及合法牌组、利用空当腾挪；当验证剩余牌能全部直接进入收牌区时，会自动逐张收齐，并提供停止及整轮撤销。
 
-[![实际游戏界面截图 — Haunted FreeCell](https://halloween-freecell.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-freecell.crazy3d.org/)
+[![实际游戏界面截图 — Haunted FreeCell](https://halloween-freecell.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-freecell)
 
 ### 03 · 🍬 女巫糖果工坊 · Witch’s Candy Blocks
 
-**[立即游玩](https://halloween-block-blast.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-block-blast) · [视频介绍](https://halloween-block-blast.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-block-blast)** · [源码](https://github.com/AshinTop/halloween-block-blast) · [视频介绍](https://halloween-block-blast.crazy3d.org/intro.html)
 
 把糖果形状摆进 8×8 棋盘，填满整行或整列即可清除，颜色不必相同。既有持续计分的经典模式，也有五份固定魔药订单；每局一次月光回溯，能让你重新考虑落点。
 
-[![实际游戏界面截图 — Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-block-blast.crazy3d.org/)
+[![实际游戏界面截图 — Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-block-blast)
 
 ### 04 · 🎵 午夜怪物乐队 · Pumpkin Jam
 
-**[立即游玩](https://halloween-sprunki.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-sprunki) · [视频介绍](https://halloween-sprunki.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-sprunki)** · [源码](https://github.com/AshinTop/halloween-sprunki) · [视频介绍](https://halloween-sprunki.crazy3d.org/intro.html)
 
 从八个原创声音角色中搭出四轨怪物乐队，发现隐藏合奏，再分享你的编曲。还可以倾听幽灵回声，按顺序复现五轮短旋律；声音由你的点击操作启动。
 
-[![实际游戏界面截图 — Pumpkin Jam](https://halloween-sprunki.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-sprunki.crazy3d.org/)
+[![实际游戏界面截图 — Pumpkin Jam](https://halloween-sprunki.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-sprunki)
 
 ### 05 · 💞 双幽灵心动逃脱 · Haunted Hearts
 
-**[立即游玩](https://halloween-love-game.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-love-game) · [视频介绍](https://halloween-love-game.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-love-game)** · [源码](https://github.com/AshinTop/halloween-love-game) · [视频介绍](https://halloween-love-game.crazy3d.org/intro.html)
 
 带露娜和罗丝穿过八个合作解谜房间，找回两半爱心、帮伙伴开门，并把灯笼传过迷雾。可以单人切换两位幽灵，也可以在同一台设备上两人商量、轮流操作。
 
-[![实际游戏界面截图 — Haunted Hearts](https://halloween-love-game.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-love-game.crazy3d.org/)
+[![实际游戏界面截图 — Haunted Hearts](https://halloween-love-game.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-love-game)
 
 ### 06 · 🕯️ 幽灵灯阵 · Ghost Lanterns 3D
 
-**[立即游玩](https://halloween-3d.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-3d) · [视频介绍](https://halloween-3d.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-3d)** · [源码](https://github.com/AshinTop/halloween-3d) · [视频介绍](https://halloween-3d.crazy3d.org/intro.html)
 
 点击一盏南瓜灯，会翻转它和上下左右邻灯的明暗，目标是点亮整座花园。十二关逐步加入更大的棋盘与灵魂连锁，支持提示、撤销，以及 WebGL 不可用时的 Canvas 3D 渲染。
 
-[![实际游戏界面截图 — Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-3d.crazy3d.org/)
+[![实际游戏界面截图 — Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-3d)
 
 ### 07 · 🧩 南瓜滑块密室 · Pumpkin Shift
 
-**[立即游玩](https://halloween-pumpkin-shift.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) · [视频介绍](https://halloween-pumpkin-shift.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-pumpkin-shift)** · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) · [视频介绍](https://halloween-pumpkin-shift.crazy3d.org/intro.html)
 
 把数字石板排好，打开十二间滑块密室：前八关为 3×3，后四关为 4×4。每关有两次月光滑移，可用一步移动整段行或列；还能撤销、挑战按 UTC 日期生成的每日房间。
 
-[![实际游戏界面截图 — Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-pumpkin-shift.crazy3d.org/)
+[![实际游戏界面截图 — Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-pumpkin-shift)
 
 ### 08 · 🃏 南瓜三峰纸牌 · Trick-or-Treat TriPeaks
 
-**[立即游玩](https://halloween-tripeaks.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-tripeaks) · [视频介绍](https://halloween-tripeaks.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-tripeaks)** · [源码](https://github.com/AshinTop/halloween-tripeaks) · [视频介绍](https://halloween-tripeaks.crazy3d.org/intro.html)
 
 选择与当前废牌点数相邻的暴露牌，A 和 K 也能衔接，连击可以赚取月光桥。八个旅程牌局都有无需抽备用牌的验证解法；经典及每日随机牌局不保证一定可解。
 
-[![实际游戏界面截图 — Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-tripeaks.crazy3d.org/)
+[![实际游戏界面截图 — Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-tripeaks)
 
 ### 09 · ⚗️ 魔药连消 · Witch’s Potion Match
 
-**[立即游玩](https://halloween-potion-match.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-potion-match) · [视频介绍](https://halloween-potion-match.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-potion-match)** · [源码](https://github.com/AshinTop/halloween-potion-match) · [视频介绍](https://halloween-potion-match.crazy3d.org/intro.html)
 
 在 6×6 棋盘交换相邻材料，连成三个或更多，完成十二份固定配方并在步数用完前点亮烛火。保留那一次月光火花，在关键时刻清掉交叉的一行一列，让连锁消除把魔药锅煮沸。
 
-[![实际游戏界面截图 — Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-potion-match.crazy3d.org/)
+[![实际游戏界面截图 — Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-potion-match)
 
 ### 10 · 🪞 月镜双影 · Moonlit Mirrors
 
-**[立即游玩](https://halloween-mirror-hearts.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-mirror-hearts) · [视频介绍](https://halloween-mirror-hearts.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-mirror-hearts)** · [源码](https://github.com/AshinTop/halloween-mirror-hearts) · [视频介绍](https://halloween-mirror-hearts.crazy3d.org/intro.html)
 
 用同一组方向按钮同时移动两位幽灵，而两侧房间的水平运动互为镜像。共享钥匙、门与后续关卡的相位切换组成十二道协调谜题；提示会从当前位置计算真实的最短路线。
 
-[![实际游戏界面截图 — Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-mirror-hearts.crazy3d.org/)
+[![实际游戏界面截图 — Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-mirror-hearts)
 
 ### 11 · 🥁 怪物节拍巡游 · Midnight Rhythm Parade
 
-**[立即游玩](https://halloween-rhythm-parade.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-rhythm-parade) · [视频介绍](https://halloween-rhythm-parade.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-rhythm-parade)** · [源码](https://github.com/AshinTop/halloween-rhythm-parade) · [视频介绍](https://halloween-rhythm-parade.crazy3d.org/intro.html)
 
 跟着三首原创 Web Audio 曲目，在四条轨道按 D、F、J、K，或点击触摸按钮。练习模式使用 75% 速度，不会覆盖正常速度纪录，还可在 −150 至 +150 毫秒之间调整判定偏移。
 
-[![实际游戏界面截图 — Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-rhythm-parade.crazy3d.org/)
+[![实际游戏界面截图 — Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-rhythm-parade)
 
 ### 12 · 👻 幽灵巡夜迷宫 3D · Ghostkeeper Maze 3D
 
-**[立即游玩](https://halloween-haunted-maze.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-haunted-maze) · [视频介绍](https://halloween-haunted-maze.crazy3d.org/intro.html)
+**[立即游玩](https://crazy3d.org/halloween-haunted-maze)** · [源码](https://github.com/AshinTop/halloween-haunted-maze) · [视频介绍](https://halloween-haunted-maze.crazy3d.org/intro.html)
 
 探索十二座第一人称迷宫，收集三盏失落的幽灵灯与一把钥匙，再寻找月门出口。迷路时可查看地图或请小幽灵指路；没有追逐敌人和倒计时，还有按 UTC 日期生成的每日路线。
 
-[![实际游戏界面截图 — Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-haunted-maze.crazy3d.org/)
+[![实际游戏界面截图 — Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-haunted-maze)
 
 以上图片是各游戏托管的真实界面截图。每款的视频链接均指向**用实际截图编排的 24 秒带字幕静音介绍**，不是连续操作的实录录像。
 
@@ -139,7 +139,7 @@ node --check club.js
 
 把仓库根目录作为静态目录发布即可。使用 **GitHub Pages** 时，选择 **Deploy from a branch → main → /(root)**，并保留 `.nojekyll`。使用 **Cloudflare Pages** 时，按静态 HTML 项目配置，发布包含 `index.html` 的目录；如需构建命令，可使用不执行构建的 `exit 0`。
 
-合集已通过 GitHub Pages 发布：**[打开午夜糖果俱乐部](https://ashintop.github.io/halloween-games/)**。上面十二款游戏的链接已经指向实际在线的 Cloudflare 地址。合集资源采用相对路径，也可以部署在 GitHub Pages 的仓库子路径下。
+合集已通过 GitHub Pages 发布：**[打开午夜糖果俱乐部](https://ashintop.github.io/halloween-games/)**。上面十二款游戏的玩家链接指向各自的 Crazy3D 游戏页面；独立合集播放器仍嵌入各游戏的 Cloudflare 子域名。合集资源采用相对路径，也可以部署在 GitHub Pages 的仓库子路径下。
 
 托管参考文档: [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Cloudflare Pages — Static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/).
 

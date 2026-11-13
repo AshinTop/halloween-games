@@ -2,7 +2,7 @@
 
 # 🎃 Jogos de Halloween — 12 minijogos grátis para navegador
 
-**[🎃 Jogue os 12 jogos de Halloween on-line →](https://ashintop.github.io/halloween-games/)**
+**[🎃 Jogue os 12 jogos de Halloween on-line →](https://crazy3d.org/tag/halloween-games)**
 
 **Midnight Candy Club** reúne doze jogos acolhedores de Halloween: números de abóbora, paciência assombrada, blocos de doces, fantasmas espelhados, música de monstros, ritmo e pequenas aventuras 3D. Escolha um cartão na página da coleção ou abra qualquer jogo pelos links abaixo. 👻
 
@@ -17,99 +17,99 @@ A coleção mantém o azul da meia-noite, a luz quente da lua, o fantasma flutua
 
 ### 01 · 🎃 Pumpkin 2048
 
-**[Jogar agora](https://halloween-2048.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-2048) · [Apresentação em vídeo](https://halloween-2048.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/midnight-pumpkin-2048)** · [Código](https://github.com/AshinTop/halloween-2048) · [Apresentação em vídeo](https://halloween-2048.crazy3d.org/intro.html)
 
 Deslize peças de abóbora iguais para combinar números, chegar a 2048 e experimentar três desafios Lantern Trials com limite de movimentos. Moon Swap acrescenta uma decisão de posicionamento às regras conhecidas; use as setas do teclado ou os botões de direção.
 
-[![Captura real do jogo — Pumpkin 2048](https://halloween-2048.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-2048.crazy3d.org/)
+[![Captura real do jogo — Pumpkin 2048](https://halloween-2048.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/midnight-pumpkin-2048)
 
 ### 02 · 🃏 Haunted FreeCell
 
-**[Jogar agora](https://halloween-freecell.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-freecell) · [Apresentação em vídeo](https://halloween-freecell.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-freecell)** · [Código](https://github.com/AshinTop/halloween-freecell) · [Apresentação em vídeo](https://halloween-freecell.crazy3d.org/intro.html)
 
 Jogue uma partida completa de FreeCell com 52 cartas ou três finais Lantern Rescue. Arraste cartas e sequências válidas, aproveite as células livres e veja as últimas cartas serem recolhidas automaticamente quando houver uma rota completa comprovada até as fundações; é possível parar ou desfazer todo o lote.
 
-[![Captura real do jogo — Haunted FreeCell](https://halloween-freecell.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-freecell.crazy3d.org/)
+[![Captura real do jogo — Haunted FreeCell](https://halloween-freecell.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-freecell)
 
 ### 03 · 🍬 Witch’s Candy Blocks
 
-**[Jogar agora](https://halloween-block-blast.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-block-blast) · [Apresentação em vídeo](https://halloween-block-blast.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-block-blast)** · [Código](https://github.com/AshinTop/halloween-block-blast) · [Apresentação em vídeo](https://halloween-block-blast.crazy3d.org/intro.html)
 
 Encaixe peças de doce em um tabuleiro de 8×8 e complete linhas ou colunas para eliminá-las; as cores não precisam combinar. Escolha o modo clássico de pontuação contínua ou cinco pedidos Potion Orders, com um Moon Rewind para repensar uma jogada.
 
-[![Captura real do jogo — Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-block-blast.crazy3d.org/)
+[![Captura real do jogo — Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-block-blast)
 
 ### 04 · 🎵 Pumpkin Jam
 
-**[Jogar agora](https://halloween-sprunki.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-sprunki) · [Apresentação em vídeo](https://halloween-sprunki.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-sprunki)** · [Código](https://github.com/AshinTop/halloween-sprunki) · [Apresentação em vídeo](https://halloween-sprunki.crazy3d.org/intro.html)
 
 Monte uma banda de monstros com quatro faixas e oito personagens sonoros originais, descubra conjuntos secretos e compartilhe seu arranjo. Em Ghost Echo, ouça e repita cinco rodadas de pequenos padrões musicais; o som começa depois de você acionar um controle.
 
-[![Captura real do jogo — Pumpkin Jam](https://halloween-sprunki.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-sprunki.crazy3d.org/)
+[![Captura real do jogo — Pumpkin Jam](https://halloween-sprunki.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-sprunki)
 
 ### 05 · 💞 Haunted Hearts
 
-**[Jogar agora](https://halloween-love-game.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-love-game) · [Apresentação em vídeo](https://halloween-love-game.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-love-game)** · [Código](https://github.com/AshinTop/halloween-love-game) · [Apresentação em vídeo](https://halloween-love-game.crazy3d.org/intro.html)
 
 Guie Luna e Rose por oito salas cooperativas, recupere suas metades de coração, segure portas abertas e passe uma lanterna pela névoa. Uma pessoa pode alternar entre os dois fantasmas, ou duas podem planejar e jogar em turnos no mesmo dispositivo.
 
-[![Captura real do jogo — Haunted Hearts](https://halloween-love-game.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-love-game.crazy3d.org/)
+[![Captura real do jogo — Haunted Hearts](https://halloween-love-game.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-love-game)
 
 ### 06 · 🕯️ Ghost Lanterns 3D
 
-**[Jogar agora](https://halloween-3d.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-3d) · [Apresentação em vídeo](https://halloween-3d.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-3d)** · [Código](https://github.com/AshinTop/halloween-3d) · [Apresentação em vídeo](https://halloween-3d.crazy3d.org/intro.html)
 
 Toque em uma lanterna de abóbora para inverter sua luz e a dos quatro vizinhos ortogonais, até iluminar todo o jardim. Doze desafios trazem tabuleiros maiores e lanternas interligadas, com dicas, desfazer e renderização alternativa em Canvas 3D quando WebGL não está disponível.
 
-[![Captura real do jogo — Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-3d.crazy3d.org/)
+[![Captura real do jogo — Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-3d)
 
 ### 07 · 🧩 Pumpkin Shift
 
-**[Jogar agora](https://halloween-pumpkin-shift.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) · [Apresentação em vídeo](https://halloween-pumpkin-shift.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-pumpkin-shift)** · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) · [Apresentação em vídeo](https://halloween-pumpkin-shift.crazy3d.org/intro.html)
 
 Organize as pedras numeradas em doze salas deslizantes: oito tabuleiros de 3×3 seguidos por quatro de 4×4. Cada sala oferece dois Moon Glides para mover um trecho de linha ou coluna em uma única jogada; há também desfazer e um desafio diário por data UTC.
 
-[![Captura real do jogo — Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-pumpkin-shift.crazy3d.org/)
+[![Captura real do jogo — Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-pumpkin-shift)
 
 ### 08 · 🃏 Trick-or-Treat TriPeaks
 
-**[Jogar agora](https://halloween-tripeaks.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-tripeaks) · [Apresentação em vídeo](https://halloween-tripeaks.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-tripeaks)** · [Código](https://github.com/AshinTop/halloween-tripeaks) · [Apresentação em vídeo](https://halloween-tripeaks.crazy3d.org/intro.html)
 
 Remova cartas expostas com valor imediatamente acima ou abaixo do descarte, incluindo a ligação entre Ás e Rei, e ganhe um Moon Bridge com sequências de acertos. As oito partidas Journey têm soluções verificadas sem comprar do monte; partidas aleatórias Classic e diárias podem não ter solução.
 
-[![Captura real do jogo — Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-tripeaks.crazy3d.org/)
+[![Captura real do jogo — Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-tripeaks)
 
 ### 09 · ⚗️ Witch’s Potion Match
 
-**[Jogar agora](https://halloween-potion-match.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-potion-match) · [Apresentação em vídeo](https://halloween-potion-match.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-potion-match)** · [Código](https://github.com/AshinTop/halloween-potion-match) · [Apresentação em vídeo](https://halloween-potion-match.crazy3d.org/intro.html)
 
 Troque ingredientes vizinhos em um tabuleiro de 6×6 para formar combinações de três, completar doze receitas e acender as velas dentro do limite de movimentos. Guarde o Moon Spark de uso único para limpar uma linha e uma coluna cruzadas e criar cascatas de magia.
 
-[![Captura real do jogo — Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-potion-match.crazy3d.org/)
+[![Captura real do jogo — Witch’s Potion Match](https://halloween-potion-match.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-potion-match)
 
 ### 10 · 🪞 Moonlit Mirrors
 
-**[Jogar agora](https://halloween-mirror-hearts.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-mirror-hearts) · [Apresentação em vídeo](https://halloween-mirror-hearts.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-mirror-hearts)** · [Código](https://github.com/AshinTop/halloween-mirror-hearts) · [Apresentação em vídeo](https://halloween-mirror-hearts.crazy3d.org/intro.html)
 
 Mova dois fantasmas com os mesmos controles enquanto os movimentos horizontais se espelham entre duas salas. Chaves compartilhadas, portões e mudanças de fase criam doze desafios de coordenação; as dicas calculam uma rota mínima real a partir da posição atual.
 
-[![Captura real do jogo — Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-mirror-hearts.crazy3d.org/)
+[![Captura real do jogo — Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-mirror-hearts)
 
 ### 11 · 🥁 Midnight Rhythm Parade
 
-**[Jogar agora](https://halloween-rhythm-parade.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-rhythm-parade) · [Apresentação em vídeo](https://halloween-rhythm-parade.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-rhythm-parade)** · [Código](https://github.com/AshinTop/halloween-rhythm-parade) · [Apresentação em vídeo](https://halloween-rhythm-parade.crazy3d.org/intro.html)
 
 Toque três músicas originais de Web Audio em quatro pistas usando D, F, J, K ou os botões de toque. O modo de prática usa 75% da velocidade e não substitui os recordes em velocidade normal; o ajuste de tempo vai de −150 ms a +150 ms.
 
-[![Captura real do jogo — Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-rhythm-parade.crazy3d.org/)
+[![Captura real do jogo — Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-rhythm-parade)
 
 ### 12 · 👻 Ghostkeeper Maze 3D
 
-**[Jogar agora](https://halloween-haunted-maze.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-haunted-maze) · [Apresentação em vídeo](https://halloween-haunted-maze.crazy3d.org/intro.html)
+**[Jogar agora](https://crazy3d.org/halloween-haunted-maze)** · [Código](https://github.com/AshinTop/halloween-haunted-maze) · [Apresentação em vídeo](https://halloween-haunted-maze.crazy3d.org/intro.html)
 
 Explore doze labirintos em primeira pessoa, encontre três espíritos de lanterna e uma chave e procure o portal lunar. Um mapa e um fantasma que encontra caminhos ajudam na exploração; não há inimigos perseguindo nem contagem regressiva, e um labirinto diário segue a data UTC.
 
-[![Captura real do jogo — Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/docs/images/gameplay.jpg)](https://halloween-haunted-maze.crazy3d.org/)
+[![Captura real do jogo — Ghostkeeper Maze 3D](https://halloween-haunted-maze.crazy3d.org/docs/images/gameplay.jpg)](https://crazy3d.org/halloween-haunted-maze)
 
 As imagens acima são capturas reais das interfaces e ficam hospedadas junto de cada jogo. Cada apresentação é um **passeio silencioso de 24 segundos, com legendas e capturas reais**, e não uma gravação contínua de uma partida.
 
@@ -139,7 +139,7 @@ node --check club.js
 
 Publique a raiz do repositório como um diretório estático. No **GitHub Pages**, escolha **Deploy from a branch → main → /(root)** e mantenha `.nojekyll`. No **Cloudflare Pages**, use a configuração de HTML estático e publique o diretório que contém `index.html`; se precisar de um comando sem compilação, use `exit 0`.
 
-A coleção já está publicada no GitHub Pages: **[Abrir Midnight Candy Club](https://ashintop.github.io/halloween-games/)**. Os doze links acima já apontam para os jogos ativos na Cloudflare. Os arquivos relativos também funcionam no subcaminho de um repositório do GitHub Pages.
+A coleção já está publicada no GitHub Pages: **[Abrir Midnight Candy Club](https://ashintop.github.io/halloween-games/)**. Os doze links para jogar acima levam às páginas dos jogos na Crazy3D; o player da coleção independente continua incorporando os subdomínios dos jogos na Cloudflare. Os arquivos relativos também funcionam no subcaminho de um repositório do GitHub Pages.
 
 Documentação da hospedagem: [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Cloudflare Pages — Static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/).
 
